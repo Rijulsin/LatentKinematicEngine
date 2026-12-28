@@ -1,0 +1,15 @@
+# Runtime dependencies for the Latent Kinematic Engine (LKE).
+# Code in this repository was developed and run with Python 3.10.
+# Versions are unpinned; install into a fresh virtual environment.
+
+torch
+transformers
+numpy
+spacy
+tqdm
+PyYAML
+flask
+
+# spaCy model used by the kinematic query parser (UI/app.py and the training
+# and evaluation scripts). Install it after the packages above:
+#   python -m spacy download en_core_web_sm
