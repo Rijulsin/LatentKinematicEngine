@@ -46,9 +46,9 @@ git clone https://github.com/Rijulsin/LatentKinematicEngine.git
 cd LatentKinematicEngine
 ```
 
-2. Install the required dependencies:
+2. Install the required dependencies (also listed in `requirements.txt`):
 ```bash
-pip install torch torchvision transformers flask pyyaml
+pip install -r requirements.txt
 ```
 
 3. Download the spaCy language model used for kinematic disentanglement:
